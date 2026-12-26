@@ -1,2 +1,8 @@
-[![b8ce930d81ff54bb980079abccc620ec.jpg](https://i.postimg.cc/52cnqgDK/b8ce930d81ff54bb980079abccc620ec.jpg)](https://postimg.cc/2VwQCQkn)
-&emsp;&emsp;&emsp;&emsp;  
+[![Untitled26-20261227004018.png](https://i.postimg.cc/2SW9Qv7X/Untitled26-20261227004018.png)](https://postimg.cc/VJYF1JTj)
+[![Untitled24-20261227002622.png](https://i.postimg.cc/8CD4LY5H/Untitled24-20261227002622.png)](https://postimg.cc/fV2YNBYt)
+$\color{#EDD5AA}\textsf{ main acc is }$ 
+
+[![Untitled26-20261227004121.png](https://i.postimg.cc/LsNtL6wx/Untitled26-20261227004121.png)](https://postimg.cc/8FffVD1v)
+[![Untitled24-20261227003652.png](https://i.postimg.cc/TwsnNNRJ/Untitled24-20261227003652.png)](https://postimg.cc/xJKkcRNX)
+[![Untitled24-20261227002700.png](https://i.postimg.cc/Hn7Xq0nd/Untitled24-20261227002700.png)](https://postimg.cc/N2BKTHRz)
+[![Untitled26-20261227004121.png](https://i.postimg.cc/LsNtL6wx/Untitled26-20261227004121.png)](https://postimg.cc/8FffVD1v)
